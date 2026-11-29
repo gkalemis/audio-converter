@@ -2,6 +2,12 @@
 
 A Windows x64 audio converter built with C#, .NET 10, WPF, and FFmpeg. Files are processed locally.
 
+## Download
+
+**[Download Audio Converter v0.1.1-beta for Windows x64](https://github.com/gkalemis/audio-converter/releases/download/v0.1.1-beta/AudioConverter-v0.1.1-beta.exe)**
+
+The portable executable includes .NET and FFmpeg. [View the beta release and notes](https://github.com/gkalemis/audio-converter/releases/tag/v0.1.1-beta).
+
 ## Run the Windows app
 
 1. Extract the Windows ZIP to a folder you can write to.
