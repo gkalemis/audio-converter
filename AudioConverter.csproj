@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>AudioConverter</AssemblyName><ApplicationIcon>AudioConverter.ico</ApplicationIcon>
+    <Version>0.1.1-beta</Version>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="AudioConverter.ico" /></ItemGroup>
+  <PropertyGroup Condition="'$(PortableToolsDir)' != ''">
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(PortableToolsDir)' != ''">
+    <Content Include="$(PortableToolsDir)\*.exe;$(PortableToolsDir)\FFmpeg-*.txt"
+             Link="tools\%(Filename)%(Extension)" CopyToPublishDirectory="Always" />
+  </ItemGroup>
+
+</Project>
+
+
+
+

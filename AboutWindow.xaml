@@ -1,0 +1,23 @@
+<Window x:Class="AudioConverter.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About Audio Converter" Icon="AudioConverter.ico" SizeToContent="WidthAndHeight"
+        ResizeMode="NoResize" WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+        Background="#172333" Foreground="#F6FAFC" FontFamily="Segoe UI" ThemeMode="Dark">
+  <Border Background="#223349" CornerRadius="18" Margin="16" Padding="24" MinWidth="390">
+    <StackPanel>
+      <Image Source="{StaticResource WaveformLogo}" Width="64" Height="64" HorizontalAlignment="Left"/>
+      <TextBlock Text="Audio Converter" FontSize="26" FontWeight="SemiBold" Margin="0,10,0,0"/>
+      <TextBlock x:Name="VersionLabel" Foreground="#A5E4D6" Margin="0,4,0,16"/>
+      <TextBlock x:Name="AuthorLabel" FontWeight="SemiBold" Margin="0,0,0,6"/>
+      <TextBlock x:Name="GitHubRow" Margin="0,0,0,14">
+        <Run Text="GitHub  "/><Hyperlink x:Name="GitHubLink" Foreground="#A5E4D6" RequestNavigate="OpenGitHub"/>
+      </TextBlock>
+      <TextBlock Text="Convert audio files and surround sound on Windows." Foreground="#C2D2DD"
+                 MaxWidth="342" TextWrapping="Wrap" Margin="0,0,0,14"/>
+      <Button Content="Close" IsCancel="True" IsDefault="True" HorizontalAlignment="Right"
+              MinWidth="92" Padding="12,6" Foreground="#172B37" Background="#EEF6F7"/>
+    </StackPanel>
+  </Border>
+</Window>
+
